@@ -1,0 +1,7 @@
+travel-data/
+**/profiles/*.md
+**/history/*.md
+**/trips/
+**/itineraries/
+.env
+.env.*
